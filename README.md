@@ -2,7 +2,7 @@
   <img src="assets/header.svg" alt="Eduarda Kacprzak — dev full stack" width="100%">
 </p>
 
-Oi! Sou a Duda, dev em Cascavel (PR). Gosto de transformar ideia em produto que funciona e tem cara própria. Faço o front em React e TypeScript, o back em Java com Spring Boot e uso Supabase quando o projeto precisa sair rápido.
+Oi! Sou a Duda. Gosto de transformar ideia em produto que funciona e tem cara própria. Faço o front em React e TypeScript, o back em Java com Spring Boot e uso Supabase quando o projeto precisa sair rápido.
 
 <p>
   <a href="https://www.linkedin.com/in/eduarda-kacprzak/"><img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=flat-square&logo=linkedin&logoColor=FF5E2C" alt="LinkedIn"></a>
