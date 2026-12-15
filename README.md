@@ -2,7 +2,7 @@
   <img src="assets/banner-v3.svg" alt="Eduarda Kacprzak — engenheira de software full-stack" width="100%">
 </a>
 
-Oi, sou a Duda. Crio sites, sistemas e produtos digitais do zero, da interface ao back-end.
+Crio sites, sistemas e produtos digitais do zero, da interface ao back-end.
 
 **Stack:** React · TypeScript · Next.js · Java · Spring Boot · PostgreSQL · Supabase
 
