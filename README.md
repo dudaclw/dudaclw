@@ -1,5 +1,5 @@
 <a href="https://kacprzak-duda.vercel.app">
-  <img src="assets/header.svg" alt="Eduarda Kacprzak — engenheira de software full-stack" width="100%">
+  <img src="assets/banner.svg" alt="Eduarda Kacprzak — engenheira de software full-stack" width="100%">
 </a>
 
 Oi, sou a Duda. Crio sites, sistemas e produtos digitais do zero, da interface ao back-end.
