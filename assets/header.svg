@@ -1,33 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-label="Eduarda Kacprzak — dev full stack">
-  <style>
-    .m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,monospace}
-    .h{font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-weight:900;letter-spacing:-2px}
-    .l{opacity:0;animation:cyc 12s infinite}
-    .l2{animation-delay:4s}.l3{animation-delay:8s}
-    @keyframes cyc{0%{opacity:0;transform:translateY(8px)}3%,30%{opacity:1;transform:none}33%,100%{opacity:0}}
-    .cur{animation:blink 1s steps(1) infinite}
-    @keyframes blink{50%{opacity:0}}
-    .bar{animation:grow 2.4s ease-out forwards;transform-origin:left;transform:scaleX(0)}
-    @keyframes grow{to{transform:scaleX(1)}}
-    .sq{animation:spin 6s linear infinite;transform-origin:792px 118px}
-    @keyframes spin{to{transform:rotate(360deg)}}
-  </style>
-  <rect width="860" height="230" fill="#F2EFE8"/>
-  <rect x="10" y="10" width="840" height="210" fill="#F2EFE8" stroke="#1A1A1A" stroke-width="3"/>
-  <rect x="10" y="10" width="840" height="30" fill="#1A1A1A"/>
-  <text x="24" y="31" class="m" font-size="13" fill="#F2EFE8">~/dudaclw — README.md</text>
-  <rect x="806" y="18" width="14" height="14" fill="#FF5E2C"/>
-  <rect x="784" y="18" width="14" height="14" fill="none" stroke="#F2EFE8" stroke-width="2"/>
-  <text x="34" y="110" class="h" font-size="58" fill="#1A1A1A">EDUARDA</text>
-  <text x="34" y="160" class="h" font-size="58" fill="#1A1A1A">KACPRZAK<tspan fill="#FF5E2C">.</tspan></text>
-  <rect x="34" y="176" width="440" height="6" fill="#FF5E2C" class="bar"/>
-  <g class="m" font-size="15" fill="#1A1A1A">
-    <text x="34" y="205" class="l">&gt; front: react · typescript · tailwind</text>
-    <text x="34" y="205" class="l l2">&gt; back: java · spring boot · supabase</text>
-    <text x="34" y="205" class="l l3">&gt; códigos com erro de sintaxe</text>
-  </g>
-  <rect x="470" y="192" width="9" height="16" fill="#FF5E2C" class="cur"/>
-  <g class="sq"><rect x="752" y="78" width="80" height="80" fill="none" stroke="#1A1A1A" stroke-width="3"/></g>
-  <rect x="772" y="98" width="40" height="40" fill="#FF5E2C"/>
-  <text x="832" y="205" class="m" font-size="12" fill="#1A1A1A" text-anchor="end">cascavel · pr</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-label="Eduarda Kacprzak — engenheira de software full-stack">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a0a0c"/><stop offset=".55" stop-color="#130c24"/><stop offset="1" stop-color="#0a0712"/>
+  </linearGradient>
+  <radialGradient id="glowA" cx=".85" cy="0" r=".7"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glowB" cx="0" cy="1" r=".6"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".16"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#26262d" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="spot"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <radialGradient id="spotGlow"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".22"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient></defs>
+<style>
+  .m{font-family:'Geist Mono','SF Mono',SFMono-Regular,Menlo,Consolas,monospace}
+  .d{font-family:'Archivo Black','Arial Black','Helvetica Neue',Arial,sans-serif;font-weight:900}
+  .blink{animation:b 1s steps(1) infinite} @keyframes b{50%{opacity:0}}
+  .pulse{animation:p 1.6s ease-in-out infinite} @keyframes p{50%{opacity:.35}}
+  @media (prefers-reduced-motion:reduce){.blink,.pulse{animation:none}}
+</style>
+  <rect width="1000" height="420" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="420" rx="18" fill="url(#glowA)"/>
+  <rect width="1000" height="420" rx="18" fill="url(#glowB)"/>
+  <rect width="1000" height="420" rx="18" fill="url(#grid)" opacity=".22"/>
+  <mask id="m"><circle r="230" fill="url(#spot)"><animateMotion dur="16.0s" repeatCount="indefinite" path="M780 120 C 600 40, 200 60, 160 300 S 700 420, 780 120" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/></circle></mask>
+  <rect width="1000" height="420" rx="18" fill="url(#grid)" mask="url(#m)"/>
+  <circle r="300" fill="url(#spotGlow)"><animateMotion dur="16.0s" repeatCount="indefinite" path="M780 120 C 600 40, 200 60, 160 300 S 700 420, 780 120" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .55 1"/></circle>
+<rect x="20" y="18" width="960" height="44" rx="14" fill="url(#glass)" stroke="#fff" stroke-opacity=".12"/><path d="M34 18.5H966" stroke="#fff" stroke-opacity=".3"/>
+<text x="44" y="45" class="m" font-size="14" fill="#edebe8"><tspan fill="#8b5cf6">~/</tspan>dudaclw<tspan fill="#8b5cf6" class="blink">_</tspan></text>
+<text x="330" y="45" class="m" font-size="13" fill="#8b8b94"><tspan fill="#8b5cf6">01.</tspan>web</text>
+<text x="414" y="45" class="m" font-size="13" fill="#8b8b94"><tspan fill="#8b5cf6">02.</tspan>dev</text>
+<text x="498" y="45" class="m" font-size="13" fill="#8b8b94"><tspan fill="#8b5cf6">03.</tspan>processo</text>
+<text x="622" y="45" class="m" font-size="13" fill="#8b8b94"><tspan fill="#8b5cf6">04.</tspan>contato</text>
+<rect x="886" y="30" width="34" height="20" rx="6" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".12"/><text x="903" y="44" class="m" font-size="11" fill="#8b8b94" text-anchor="middle">⌘K</text>
+<text x="958" y="45" class="m" font-size="12" fill="#8b8b94" text-anchor="end">[v2]</text>
+<rect x="34" y="61" width="0" height="1.5" fill="#8b5cf6"><animate attributeName="width" values="0;932" dur="16.0s" repeatCount="indefinite"/></rect>
+<text x="50" y="128" class="m" font-size="13" fill="#8b8b94"><tspan fill="#8b5cf6">&gt;</tspan> portfólio — engenheira de software</text>
+<g transform="translate(50 222) scale(.82 1)"><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">_&lt;1&lt;[^]<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0000;0.0069;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">E-&lt;*R1}<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0069;0.0138;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">1D/A[1&lt;<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0138;0.0206;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">#^??RDA<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0206;0.0275;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">&gt;0UAR&gt;A<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0275;0.0344;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">E_^AR=A<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0344;0.0413;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">EDUARDA<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0413;0.0481;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#edebe8" opacity="0">EDUARDA<animate attributeName="opacity" values="0;1" keyTimes="0;0.0481" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text></g>
+<g transform="translate(50 312) scale(.82 1)"><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">}?*+?-[_<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0156;0.0225;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">*#C1_1^*<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0225;0.0294;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">_AC!/ZA+<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0294;0.0363;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">=0&lt;1RZA&lt;<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0363;0.0431;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">K?CPRZAK<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0431;0.0500;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">KA*PRZAK<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0500;0.0569;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">K?CPRZAK<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.0569;0.0638;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text><text class="d" font-size="96" letter-spacing="-3" fill="#8b5cf6" opacity="0">KACPRZAK<animate attributeName="opacity" values="0;1" keyTimes="0;0.0638" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text></g>
+<text x="50" y="358" class="m" font-size="14" fill="#8b8b94">Sites, sistemas e produtos digitais feitos do zero:</text>
+<text x="50" y="380" class="m" font-size="14" fill="#8b8b94">da interface ao back-end, com testes e deploy.</text>
+<rect x="590" y="150" width="370" height="232" rx="16" fill="url(#glass)" stroke="#fff" stroke-opacity=".12"/><path d="M606 150.5H944" stroke="#fff" stroke-opacity=".3"/>
+<path d="M590 182H960" stroke="#fff" stroke-opacity=".1"/>
+<circle cx="608" cy="166" r="4" fill="#ffffff33"/>
+<circle cx="621" cy="166" r="4" fill="#ffffff33"/>
+<circle cx="634" cy="166" r="4" fill="#8b5cf6"/>
+<text x="652" y="170" class="m" font-size="11" fill="#8b8b94">zsh — dudaclw</text>
+<clipPath id="c0"><rect x="606" y="192" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;0;0" keyTimes="0;0.0750;0.0778;0.0806;0.0834;0.0862;0.0891;0.0919;0.0947;0.0975;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="206" class="m" font-size="12.5" fill="#8b8b94" clip-path="url(#c0)">$ whoami</text>
+<clipPath id="c1"><rect x="606" y="214" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;70.0;77.5;85.0;92.6;100.1;107.7;115.2;122.8;130.3;137.9;145.4;153.0;160.5;168.1;175.7;183.2;190.8;198.3;205.8;213.4;220.9;228.5;236.0;243.6;251.2;258.7;266.2;273.8;281.3;288.9;296.4;304.0;311.6;0;0" keyTimes="0;0.1194;0.1201;0.1209;0.1216;0.1224;0.1231;0.1239;0.1246;0.1254;0.1261;0.1269;0.1276;0.1284;0.1291;0.1299;0.1306;0.1314;0.1321;0.1329;0.1336;0.1344;0.1351;0.1359;0.1366;0.1374;0.1381;0.1389;0.1396;0.1404;0.1411;0.1419;0.1426;0.1434;0.1441;0.1449;0.1456;0.1464;0.1471;0.1479;0.1486;0.1494;0.1501;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="228" class="m" font-size="12.5" fill="#edebe8" clip-path="url(#c1)">eduarda kacprzak — engenheira de software</text>
+<clipPath id="c2"><rect x="606" y="236" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;0;0" keyTimes="0;0.1658;0.1686;0.1714;0.1742;0.1770;0.1798;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="250" class="m" font-size="12.5" fill="#8b8b94" clip-path="url(#c2)">$ pwd</text>
+<clipPath id="c3"><rect x="606" y="258" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;0;0" keyTimes="0;0.2017;0.2024;0.2032;0.2039;0.2047;0.2054;0.2062;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="272" class="m" font-size="12.5" fill="#edebe8" clip-path="url(#c3)">brasil</text>
+<clipPath id="c4"><rect x="606" y="280" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;70.0;77.5;85.0;92.6;100.1;107.7;0;0" keyTimes="0;0.2218;0.2246;0.2274;0.2303;0.2331;0.2359;0.2387;0.2415;0.2443;0.2471;0.2499;0.2528;0.2556;0.2584;0.2612;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="294" class="m" font-size="12.5" fill="#8b8b94" clip-path="url(#c4)">$ ls projetos/</text>
+<clipPath id="c5"><rect x="606" y="302" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;70.0;77.5;0;0" keyTimes="0;0.2831;0.2838;0.2846;0.2853;0.2861;0.2868;0.2876;0.2883;0.2891;0.2898;0.2906;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="316" class="m" font-size="12.5" fill="#edebe8" clip-path="url(#c5)">web/  dev/</text>
+<clipPath id="c6"><rect x="606" y="324" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;0;0" keyTimes="0;0.3062;0.3090;0.3118;0.3146;0.3174;0.3202;0.3231;0.3259;0.3287;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="338" class="m" font-size="12.5" fill="#8b8b94" clip-path="url(#c6)">$ status</text>
+<clipPath id="c7"><rect x="606" y="346" height="20" width="0"><animate attributeName="width" values="0;0.0;9.6;17.1;24.6;32.2;39.8;47.3;54.9;62.4;70.0;77.5;85.0;92.6;100.1;107.7;115.2;122.8;130.3;137.9;145.4;153.0;160.5;168.1;175.7;183.2;190.8;198.3;205.8;213.4;220.9;228.5;236.0;243.6;0;0" keyTimes="0;0.3506;0.3513;0.3521;0.3528;0.3536;0.3543;0.3551;0.3558;0.3566;0.3573;0.3581;0.3588;0.3596;0.3603;0.3611;0.3618;0.3626;0.3633;0.3641;0.3648;0.3656;0.3663;0.3671;0.3678;0.3686;0.3693;0.3701;0.3708;0.3716;0.3723;0.3731;0.3738;0.3746;0.9625;1" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="606" y="360" class="m" font-size="12.5" fill="#8b5cf6" clip-path="url(#c7)"><tspan class="pulse">●</tspan> disponível para novos projetos</text>
+<text x="606" y="382" class="m" font-size="12.5" fill="#8b5cf6" opacity="0">▌<animate attributeName="opacity" values="0;1;0;1;0;1;0;1;0;1;0;1;0" keyTimes="0;0.3902;0.4214;0.4527;0.4839;0.5152;0.5464;0.5777;0.6089;0.6402;0.6714;0.7027;0.9625" calcMode="discrete" dur="16.0s" repeatCount="indefinite"/></text>
 </svg>
